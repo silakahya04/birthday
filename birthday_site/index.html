@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sana Küçük Bir Sürpriz 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <section id="passwordScreen" class="screen active">
+    <div class="glass-card">
+      <h1>Küçük bir doğum günü hediyesi hazırladım 💗</h1>
+      <p>Şifreyi gir 
+        (ipucu: ilk bulușmamız gün/ay...)</p>
+      <input id="passwordInput" type="password" placeholder="Şifre" />
+      <button onclick="checkPassword()"> Eee hoșgeldiniz o zaman ✨</button>
+      <p id="wrongText"></p>
+    </div>
+  </section>
+
+  <section id="envelopeScreen" class="screen">
+    <h1>Bir mektubun var 💌</h1>
+
+    <div class="envelope" onclick="openEnvelope()">
+      <div class="flap"></div>
+      <div class="letter">
+        <p>İyi ki doğdun bebeğim. Hayatta hep insanların kaderle bir araya gelip yine kaderle ayrıldığına inanırım. Bizim tanışmamız da tam öyleydi. İtalya’da bir kızla tanışıp onun bir gün hayatımda bu kadar büyük bir yer kaplayacağını söyleseler, sanırım buna asla inanmazdım. Ama şimdi buradayız. Beraber çok güzel anılar biriktirdik, biriktiriyoruz ve daha nicelerini biriktireceğiz. İyi ki o mesajı atmışım, iyi ki yollarımız kesişmiş. Seni çok ama çok seviyorum.Bu sadece sıradan bir “iyi ki doğdun” değil; iyi ki varsın, iyi ki benimlesin bir tanem.
+        </p>
+      </div>
+    </div>
+
+    <p class="hint">Zarfa dokun</p>
+  </section>
+  <section id="mainSite" class="screen">
+    <nav>
+      <div class="nav-music">
+        <h2>Maybe some people are just like fallen stars — unexpected, rare and impossible not to love ⭐</h2>
+        <p>Our soundtrack lives here marjinals🎶</p>
+      </div>
+  
+      <div class="music-links">
+        <button onclick="playMusic()">Play 🎵</button>
+  
+        <a href="https://open.spotify.com/playlist/40JQStc7jjx4FUtp9Jk8mj?si=1238221e51bd4f43" target="_blank">
+          <button>Our Playlist 💗</button>
+        </a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>İyi ki doğdun, iyi ki varsın 💖</h1>
+      <p>
+        Bu siteyi sana küçücük bir doğum günü hediyesi olarak hazırladım. 
+        Sana bir hatıra bırakmak istedim. Umarım hoșuna gider.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Anı Kutusu 📸</h2>
+      <p class="note">Buraya mutlu ve yan yana iki küçük kız bırakıyorum.</p>
+
+      <div class="gallery">
+        <div class="photo">
+          <img src="gallery1.jpg" alt="Anı 1">
+        </div>
+      
+        <div class="photo">
+          <img src="gallery2.jpg" alt="Anı 2">
+        </div>
+      
+        <div class="photo">
+          <img src="gallery3.jpg" alt="Anı 3">
+        </div>
+      
+        <div class="photo">
+          <img src="gallery4.jpg" alt="Anı 4">
+        </div>
+      </div>
+    </div>
+
+    <button class="page-btn" onclick="nextPage()">›</button>
+  </div>
+</div>
+<div class="section">
+  <h2>Küçük ama büyük anlar 💕</h2>
+
+  <div class="book-slider">
+    <button class="book-btn" onclick="prevBookPage()">‹</button>
+
+    <div class="book">
+      <div class="book-page active">
+        <img src="photo1.jpg" alt="Anı 1">
+  
+      </div>
+
+      <div class="book-page">
+        <img src="photo2.jpg" alt="Anı 2">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo3.jpg" alt="Anı 3">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo4.jpg" alt="Anı 4">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo5.jpg" alt="Anı 5">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo6.jpg" alt="Anı 6">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo7.jpg" alt="Anı 7">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo8.jpg" alt="Anı 8">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo9.jpg" alt="Anı 9">
+        
+      </div>
+
+      <div class="book-page">
+        <img src="photo10.jpg" alt="Anı 10">
+        
+      </div>
+    </div>
+
+    <button class="book-btn" onclick="nextBookPage()">›</button>
+  </div>
+</div>
+
+    <button class="book-btn" onclick="nextBookPage()">›</button>
+  </div>
+
+  <div class="book-final-note">
+    <h3>Ve en önemlisi...</h3>
+    <p>İtalya’da başlayıp taa buralara kadar gelen küçük hikâyemiz… Roma’da bir taşın üstüne oturup konuşmamızla başlayan o hikâye, şimdi Ankara’da parkta kahvelerini içen iki kıza evrildi. Birlikte nice güzel anılara...
+    </p>
+  </div>
+</div>
+
+    <div class="section final">
+      <h2> Sıla'dan son söz ehe 🎁</h2>
+      <p>
+        Doğum günün tekrar kutlu olsun meleğim. Umarım bugün yüzünün hep güldüğü, kalbinin huzurlu olduğu güzel bir gün olur. Seninle tanıştığım için kendimi gerçekten çok şanslı hissediyorum ve umarım sen de bunu hissediyorsundur.
+Bazen tartışıyoruz, bazen birbirimize kızıyoruz ama ne olursa olsun bir şekilde hep yolumuzu buluyoruz. Keşke hep yanımda olsan ve beraber zaman geçirebilsek.Umarım kendini, benim seni gördüğüm kadar güzel, özel ve değerli hissedersin. Çünkü benim gözümde hep öylesin. İyi ki doğdun. Nice güzel yaşlarına, nice beraber biriktireceğimiz anılara… Seni çok seviyorum.💗
+      </p>
+      <button onclick="confettiRain()">Son olaraktan şuraya tıklayıverin yeyyyy 🎉</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
